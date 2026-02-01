@@ -1,0 +1,2 @@
+# MagicLasso
+MagicLasso Privacy Policy

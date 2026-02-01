@@ -54,8 +54,7 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 ## Contact Us
 If you have any questions about this Privacy Policy, please contact us at:
 
-**Email:** [Your Contact Email]
-**Website:** [Your Website]
+**Email:** teast65@gmail.com
 
 ---
 
